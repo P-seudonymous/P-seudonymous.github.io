@@ -7,7 +7,11 @@
   <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}Hardware security research, competition writeups, and reports by Aryan Saraf.{{ end }}">
   <title>{{ if .IsHome }}{{ .Title }}{{ else }}{{ .Title }} · {{ .Site.Title }}{{ end }}</title>
   <link rel="preload" href="{{ "fonts/lmsans-regular-webfont.woff" | relURL }}" as="font" type="font/woff" crossorigin>
-  <link rel="stylesheet" href="{{ "css/site.css" | relURL }}?v=latin-modern-sans-1">
+  <link rel="stylesheet" href="{{ "css/site.css" | relURL }}?v=full-width-cards-1">
+  {{ if .Params.math }}
+  <script>window.MathJax = {tex: {inlineMath: {'[+]': [['$', '$']]}}};</script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-svg.js"></script>
+  {{ end }}
   <script>document.documentElement.dataset.theme = localStorage.getItem('site-theme') || 'dark';</script>
 </head>
 <body>
