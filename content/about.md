@@ -5,6 +5,7 @@ description: "Pre-Final year B.Tech student in Cyber Physical Systems at MIT, Ma
 ---
 
 My areas of interest/expertise are the research derivatives of Hardware Security(HWSec), which would be Side Channel Attacks(SCA) and Fault Injection attacks(FIA) coupled with logic design.
+My active areas of interest are on-chip cryptographic security.
 
 > Hardware security is a discipline originated from the cryptographic engineering and involves hardware design, access control, secure multi-party computation, secure key storage, ensuring code authenticity, measures to ensure that the supply chain that built the product is secure among other things.
 >
@@ -31,19 +32,19 @@ Worked on using SASCA(Soft Analytical Side Channel Analysis) to recover the key 
 
 Collected and captured traces using MS044B oscilloscope, by writing a baremetal implementation of TinyAES on STM32F407
 
->##### Still working as a UG Researcher at the lab, expecting to return back onsite from summer 2027
 
 ## Accolades and Honors
 
-### Winner, [CSAW Embedded Security Challenge 2025](https://github.com/TrustworthyComputing/csaw_esc_2025/blob/main/Finals-Leaderboard.md#1st-place-cryptonite---manipal-institute-of-technology-manipal)
+### Qualifier, [CSAW Embedded Security Challenge 2026](https://github.com/TrustworthyComputing/csaw_esc_2026/blob/main/finalists.md#india).
 
-### Runner up, CryoVault CTF, hosted by PES University Bangalore
+### Qualifier, ISEA Hardware Security Challenge, IIT Kanpur.
 
-Hopefully more to come...
+### Winner, [CSAW Embedded Security Challenge 2025](https://github.com/TrustworthyComputing/csaw_esc_2025/blob/main/Finals-Leaderboard.md#1st-place-cryptonite---manipal-institute-of-technology-manipal).
+
+### Runner up, CryoVault CTF, hosted by PES University Bangalore.
 
 ## CTF experience
 
 I'm currently a solo player as `pseudonymous`, but I'm mostly inactive, because we all know how ctfs are dead now.
 I've previously played for an academic team for a year, authoring an [ARM64 binary exploitation challenge](https://github.com/Cryptonite-MIT/niteCTF-2025/tree/main/binex/nitebus) for [them](https://ctftime.org/event/2851).
 My experience with ctfs has been extremely good, since I got into the scene when AI models weren't that good, so the norm was to manually solve challenges. I developed quite a liking for forensics and binary exploitation, while I always gravitated towards hardware, because having something physical to play with is always more fascinating.
-My stint at the academic team was not tasteful, and I'm grateful I am not associated with the team anymore, but I learnt a lot, the peer group really matters.
